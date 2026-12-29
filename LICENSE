@@ -13,18 +13,22 @@ Ele NÃO é software livre nem de código aberto.
       página, para conhecer ou avaliar o trabalho de quem o fez.
    b) Compartilhar o link desta página ou das publicações oficiais do projeto.
    c) Citar trechos curtos, com o nome de quem fez e o link do projeto.
+   d) Baixar o APK publicado no repositório oficial
+      github.com/ZallyS2/One-day-at-a-time, instalar e usar o aplicativo só para
+      TESTAR e conhecer o projeto, de forma pessoal e sem fins comerciais.
+      Quem fez o projeto pode encerrar os testes, as contas de teste ou o
+      servidor a qualquer momento.
 
 3. O QUE NÃO É PERMITIDO SEM AUTORIZAÇÃO POR ESCRITO
-   a) Instalar, executar ou usar o aplicativo ou os servidores dele.
+   a) Usar o aplicativo ou os servidores dele para qualquer fim que não seja o
+      teste permitido no item 2d.
    b) Copiar, modificar, traduzir ou reaproveitar a Obra, no todo ou em parte.
    c) Distribuir, publicar, vender, alugar ou sublicenciar a Obra, inclusive o
       APK, em lojas, sites, grupos ou qualquer outro meio.
    d) Fazer engenharia reversa do APK, contornar suas proteções ou acessar os
-      servidores e os dados do projeto.
+      servidores e os dados do projeto por fora do aplicativo.
    e) Apresentar a Obra como sua, ou remover os avisos de autoria.
    f) Usar o nome, o emblema ou as telas de forma que sugira vínculo ou apoio.
-   A presença de um APK nesta página ou no histórico dela, hoje ou no passado,
-   não autoriza ninguém a baixar, instalar ou usar o aplicativo.
 
 4. AUTORIZAÇÃO
    Pedidos devem ser feitos pelo perfil github.com/ZallyS2. Só vale a
@@ -57,11 +61,13 @@ Copyright (c) 2026 Zally (github.com/ZallyS2). All rights reserved.
 
 This project is published for portfolio demonstration only. It is NOT free or
 open source software. You may view what is published on this page, link to it, and
-quote short excerpts with attribution. Without prior written permission you may
-not install, run, copy, modify, distribute, sell, sublicense or reverse
-engineer the source code or the APK, access the project's servers or data, or
-use its name, emblem or screens. An APK being present on this page or in its history
-does not grant permission to use it. Third-party components remain under their own
+quote short excerpts with attribution. You may also download the APK published
+at github.com/ZallyS2/One-day-at-a-time and use it only to TEST the project, for
+personal and non-commercial purposes; testing may be ended at any time. Without
+prior written permission you may not use it for anything else, nor copy, modify,
+distribute, sell, sublicense or reverse engineer the source code or the APK,
+access the project's servers or data outside the app, or use its name, emblem or
+screens. Third-party components remain under their own
 licenses. Rights granted by law and by the GitHub Terms of Service are not
 affected. Provided "as is", without warranty of any kind, to the extent allowed
 by law. The Portuguese version prevails.
