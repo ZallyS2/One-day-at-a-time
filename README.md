@@ -6,6 +6,12 @@
 
 <img src="https://img.shields.io/badge/Flutter-8A2BE2?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-5C2D91?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /> <img src="https://img.shields.io/badge/Supabase-222222?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Firebase-222222?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" /> <img src="https://img.shields.io/badge/Android-333333?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
 
+<br/>
+
+<a href="https://github.com/ZallyS2/One-day-at-a-time/raw/main/one-day-at-a-time.apk"><img src="https://img.shields.io/badge/BAIXAR%20O%20APLICATIVO-8A2BE2?style=for-the-badge&logo=android&logoColor=white" height="48" alt="Baixar o aplicativo para Android" /></a>
+
+<sub>Versão 0.12.0 · Android 8.0 ou superior · 40 MB · só para teste</sub>
+
 </div>
 
 ## 📖 Sobre o projeto
@@ -43,10 +49,18 @@ Aplicativo Android para **duas pessoas** organizarem o dia a dia e se apoiarem, 
 
 ## 🧪 Quer testar?
 
-1. Baixe o arquivo `.apk.zip` deste repositório e extraia o APK.
-2. Instale em um celular com Android 8.0 ou superior.
-3. Crie uma conta e confirme o e-mail.
-4. Se o app avisar que há uma versão nova, atualize por ele mesmo.
+<div align="center">
+
+<a href="https://github.com/ZallyS2/One-day-at-a-time/raw/main/one-day-at-a-time.apk"><img src="https://img.shields.io/badge/BAIXAR%20O%20APLICATIVO-8A2BE2?style=for-the-badge&logo=android&logoColor=white" height="48" alt="Baixar o aplicativo para Android" /></a>
+
+</div>
+
+1. Abra esta página **no celular Android** e toque no botão acima.
+2. Quando terminar de baixar, abra o arquivo `one-day-at-a-time.apk`.
+3. O Android vai pedir para permitir a instalação de apps por esse navegador. Permita e toque em **Instalar**.
+4. Crie uma conta e confirme o e-mail.
+
+O aviso do Android aparece porque o app não está na Play Store. As próximas versões chegam pelo próprio aplicativo.
 
 É uma versão de teste: não coloque informações sensíveis, porque o servidor pode ser reiniciado ou desligado a qualquer momento.
 
